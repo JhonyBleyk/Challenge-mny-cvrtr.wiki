@@ -1,4 +1,4 @@
-// conversor.js mejorado con ia
+// mi conversor
 
 const API_KEY = "75ada4e47ac3a3871d91e185";
 const API_URL = `https://v6.exchangerate-api.com/v6/${API_KEY}/latest/`;
