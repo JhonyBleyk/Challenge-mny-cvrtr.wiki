@@ -33,13 +33,13 @@
         <select id="fromCurrency">
             <option value="USD">USD</option>
             <option value="EUR">EUR</option>
-            <option value="MXN">MXN</option>
+            <option value="COP">COP</option>
             <!-- Agrega más monedas si es necesario -->
         </select>
         <select id="toCurrency">
             <option value="USD">USD</option>
             <option value="EUR">EUR</option>
-            <option value="MXN">MXN</option>
+            <option value="COP">COP</option>
             <!-- Agrega más monedas si es necesario -->
         </select>
         <button onclick="convertCurrency()">Convertir</button>
